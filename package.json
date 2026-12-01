@@ -1,0 +1,21 @@
+{
+  "name": "agentic-handbook",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Animated diagrams of AI agent patterns",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && bun tools/prerender.ts",
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler deploy",
+    "og": "bun tools/og.ts",
+    "check:figures": "node tools/lint-figures.mjs",
+    "check:layout": "node tools/check-layout.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
